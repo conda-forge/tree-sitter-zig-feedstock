@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.2"
+  version: "2.0.0"
 
 package:
   name: tree-sitter-zig
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/tree-sitter-grammars/tree-sitter-zig/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 612d67059faa90ec7691e5d786d70d8f7c2c8b15b83de901b9b801122ad4cf25
+  sha256: 2152758ecf11458b9f7d8e6f25d7ef451634b5bd9a31173d5092b368278152e6
 
 build:
-  number: 1
+  number: 0
   # abi3 packages build once at python_min and ship one artifact per platform.
   skip: is_abi3 and not is_python_min
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
